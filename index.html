@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>음식 피하기!</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div class="hud-box">
+      <div class="hud-label">점수</div>
+      <div class="hud-value" id="score-val">0</div>
+    </div>
+    <div class="hud-box">
+      <div class="hud-label">목숨</div>
+      <div class="hud-value" id="life-val">❤️❤️❤️</div>
+    </div>
+  </div>
+
+  <!-- 게임 영역 -->
+  <div id="arena">
+    <div id="player">🧑</div>
+  </div>
+
+  <!-- 시작 화면 -->
+  <div class="overlay" id="start-overlay">
+    <div class="card">
+      <div class="card-title">🍔 음식 피하기!</div>
+      <div class="card-sub">
+        하늘에서 떨어지는 음식을 피하세요!<br/>
+        ← → 키보드로 이동 | 3번 맞으면 종료
+      </div>
+      <button class="btn" id="start-btn">게임 시작!</button>
+    </div>
+  </div>
+
+  <!-- 결과 화면 -->
+  <div class="overlay hidden" id="result-overlay">
+    <div class="card">
+      <div class="card-title">💀 게임 오버!</div>
+      <div class="card-score-big" id="final-score">0</div>
+      <div class="card-score-label">점</div>
+      <button class="btn" id="retry-btn">다시 하기</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
